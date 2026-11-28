@@ -1,1 +1,0 @@
-# Bazar-Management-System
